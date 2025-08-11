@@ -1,0 +1,11 @@
+# Ignore everything in target except the JAR
+target/*
+!target/Spring-security-withJwt-0.0.1-SNAPSHOT.jar
+
+# Common folders to ignore
+.git
+*.iml
+*.log
+*.class
+node_modules
+.idea
